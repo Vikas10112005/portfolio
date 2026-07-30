@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vikas Chandravanshi | Premium Portfolio</title>
+    <meta name="description" content="Premium portfolio website for Vikas Chandravanshi built with HTML, CSS and vanilla JavaScript." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="loader">
+      <div class="loader-ring"></div>
+      <p>Initializing experience...</p>
+    </div>
+
+    <div class="progress-bar"></div>
+    <div class="cursor"></div>
+    <div class="cursor-glow"></div>
+    <canvas id="particles-canvas"></canvas>
+
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+    <div class="bg-orb orb-c"></div>
+
+    <header class="navbar">
+      <a href="#home" class="logo">VC</a>
+      <button class="menu-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" aria-label="Toggle theme">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Designing elegant digital experiences</p>
+          <h1>
+            Hi,
+            <br />
+            I'm <span>Vikas Chandravanshi</span>
+          </h1>
+          <div class="typing-wrap">
+            <span class="typing-text"></span>
+            <span class="typing-cursor">|</span>
+          </div>
+          <p class="hero-intro">
+            Passionate about Python, object-oriented programming, web technologies, and building refined interfaces that feel powerful, graceful, and useful.
+          </p>
+          <div class="hero-actions">
+            <a href="resume.pdf" class="btn btn-primary magnetic" download>
+              <i class="fa-solid fa-download"></i>
+              Download Resume
+            </a>
+            <a href="#contact" class="btn btn-secondary magnetic">
+              <i class="fa-solid fa-paper-plane"></i>
+              Contact Me
+            </a>
+          </div>
+          <div class="social-row">
+            <a href="https://github.com/" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://wa.me/7447008340" target="_blank" rel="noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://t.me/" target="_blank" rel="noreferrer"><i class="fa-brands fa-telegram"></i></a>
+            <a href="mailto:vv9926@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-photo-card tilt-card">
+            <img src="profile.jpg" alt="Vikas Chandravanshi portrait" />
+          </div>
+          <div class="float-badge badge-one">Python</div>
+          <div class="float-badge badge-two">Frontend</div>
+          <div class="float-badge badge-three">Software</div>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Discover more</p>
+          <h2>About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card tilt-card reveal">
+            <p>
+              Hello! I’m <strong>Vikas Chandravanshi</strong>, a curious developer building a strong foundation in Python, OOP, HTML, CSS and JavaScript.
+            </p>
+            <p>
+              My mission is to become a professional software engineer who builds polished, useful applications with a thoughtful user experience and modern aesthetics.
+            </p>
+            <div class="timeline-list">
+              <div>
+                <span>Education</span>
+                <strong>Continuous Learning</strong>
+              </div>
+              <div>
+                <span>Focus</span>
+                <strong>Python & Web Development</strong>
+              </div>
+              <div>
+                <span>Goal</span>
+                <strong>Build impactful products</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="stats-card tilt-card reveal">
+            <div class="profile-frame">
+              <img src="profile.jpg" alt="Vikas Chandravanshi" />
+            </div>
+            <h3>Vikas Chandravanshi</h3>
+            <p>Python Developer • Frontend Learner • Future Software Engineer</p>
+            <div class="stats-grid">
+              <div>
+                <strong class="count" data-target="6">0</strong>
+                <span>Core Skills</span>
+              </div>
+              <div>
+                <strong class="count" data-target="100">0</strong>
+                <span>Commitment</span>
+              </div>
+              <div>
+                <strong class="count" data-target="3">0</strong>
+                <span>Focus Areas</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills section" id="skills">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Expertise</p>
+          <h2>Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card tilt-card reveal">
+            <div class="skill-ring" style="--progress: 90%">
+              <span>90%</span>
+            </div>
+            <h3>Python</h3>
+            <p>Clean logic, automation and problem solving.</p>
+          </article>
+          <article class="skill-card tilt-card reveal">
+            <div class="skill-ring" style="--progress: 85%">
+              <span>85%</span>
+            </div>
+            <h3>HTML</h3>
+            <p>Structured, semantic and modern web foundations.</p>
+          </article>
+          <article class="skill-card tilt-card reveal">
+            <div class="skill-ring" style="--progress: 85%">
+              <span>85%</span>
+            </div>
+            <h3>CSS</h3>
+            <p>Visual polish, layouts and responsive design.</p>
+          </article>
+          <article class="skill-card tilt-card reveal">
+            <div class="skill-ring" style="--progress: 70%">
+              <span>70%</span>
+            </div>
+            <h3>JavaScript</h3>
+            <p>Interactive experiences and dynamic interfaces.</p>
+          </article>
+          <article class="skill-card tilt-card reveal">
+            <div class="skill-ring" style="--progress: 60%">
+              <span>60%</span>
+            </div>
+            <h3>Git</h3>
+            <p>Version control and collaborative workflows.</p>
+          </article>
+          <article class="skill-card tilt-card reveal">
+            <div class="skill-ring" style="--progress: 90%">
+              <span>90%</span>
+            </div>
+            <h3>OOP</h3>
+            <p>Modular concepts and maintainable architecture.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects section" id="projects">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected work</p>
+          <h2>Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card tilt-card reveal">
+            <div class="project-media media-one"></div>
+            <div class="project-info">
+              <h3>Premium Portfolio</h3>
+              <p>A cinematic landing experience with deep glassmorphism and motion-rich interactions.</p>
+              <div class="project-links">
+                <a href="#home" class="btn btn-secondary">Live Demo</a>
+                <a href="https://github.com/" class="btn btn-primary">GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card tilt-card reveal">
+            <div class="project-media media-two"></div>
+            <div class="project-info">
+              <h3>Modern UI Concepts</h3>
+              <p>Elegant visual systems crafted for clarity, speed and premium feel on every screen.</p>
+              <div class="project-links">
+                <a href="#home" class="btn btn-secondary">Live Demo</a>
+                <a href="https://github.com/" class="btn btn-primary">GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card tilt-card reveal">
+            <div class="project-media media-three"></div>
+            <div class="project-info">
+              <h3>Developer Toolkit</h3>
+              <p>A minimalist yet expressive interface built around performance and thoughtful interaction.</p>
+              <div class="project-links">
+                <a href="#home" class="btn btn-secondary">Live Demo</a>
+                <a href="https://github.com/" class="btn btn-primary">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="resume section" id="resume">
+        <div class="resume-shell tilt-card reveal">
+          <div class="resume-content">
+            <p class="eyebrow">Professional snapshot</p>
+            <h2>Resume</h2>
+            <p>
+              A focused and growing developer profile shaped by curiosity, discipline and a deep appreciation for premium user experiences.
+            </p>
+            <a href="resume.pdf" class="btn btn-primary" download>
+              <i class="fa-solid fa-file-arrow-down"></i>
+              Download Resume
+            </a>
+          </div>
+          <div class="resume-timeline">
+            <div>
+              <h4>Learning Path</h4>
+              <p>Python, OOP, web design and storytelling through interaction.</p>
+            </div>
+            <div>
+              <h4>Current Focus</h4>
+              <p>Frontend development, responsive systems and polished UI craftsmanship.</p>
+            </div>
+            <div>
+              <h4>Next Step</h4>
+              <p>Build meaningful products and continue refining code quality.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Let’s connect</p>
+          <h2>Contact</h2>
+        </div>
+
+        <form class="contact-form tilt-card reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="Your email" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" placeholder="Project idea or enquiry" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">
+            <i class="fa-solid fa-paper-plane"></i>
+            Send Message
+          </button>
+          <p class="form-status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <h3>Vikas Chandravanshi</h3>
+        <p>vv992685@gmail.com</p>
+        <p>+91 7447008340</p>
+      </div>
+      <div class="social-links">
+        <a href="https://www.instagram.com/" target="_blank" rel="noreferrer"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/7447008340" target="_blank" rel="noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://t.me/" target="_blank" rel="noreferrer"><i class="fa-brands fa-telegram"></i></a>
+        <a href="mailto:vv9926@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://github.com/" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
